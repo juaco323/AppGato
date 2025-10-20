@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme - Minimalista -->
+    <style name="Theme.AppGato" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Colores principales -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <!-- Colores secundarios -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <!-- Superficie y fondo -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        
+        <!-- Barra de estado -->
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        
+        <!-- Navegación -->
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        
+        <!-- Botones -->
+        <item name="materialButtonStyle">@style/Widget.AppGato.Button</item>
+        
+        <!-- Transiciones de actividades -->
+        <item name="android:windowAnimationStyle">@style/WindowAnimationTransition</item>
+        
+        <!-- Ripple effect -->
+        <item name="android:colorControlHighlight">@color/ripple_light</item>
+        
+        <!-- Eliminar elevación de ActionBar -->
+        <item name="elevation">0dp</item>
+    </style>
+    
+    <!-- Estilo para transiciones de ventanas -->
+    <style name="WindowAnimationTransition">
+        <item name="android:windowEnterAnimation">@anim/slide_in_right</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_left</item>
+    </style>
+    
+    <!-- Tema con ActionBar minimalista -->
+    <style name="Theme.AppGato.WithActionBar" parent="Theme.AppGato">
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">false</item>
+        <item name="actionBarStyle">@style/Widget.AppGato.ActionBar</item>
+    </style>
+    
+    <!-- ActionBar minimalista -->
+    <style name="Widget.AppGato.ActionBar" parent="Widget.MaterialComponents.ActionBar.Primary">
+        <item name="elevation">0dp</item>
+        <item name="background">@color/surface</item>
+        <item name="titleTextStyle">@style/TextAppearance.AppGato.ActionBar.Title</item>
+    </style>
+    
+    <style name="TextAppearance.AppGato.ActionBar.Title" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

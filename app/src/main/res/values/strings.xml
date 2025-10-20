@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppGato</string>
+    <string name="cat_name_prompt">¿Cuál es el nombre de tu gato?</string>
+    <string name="save">Guardar</string>
+    <string name="portions_counter">Contador de porciones</string>
+    <string name="menu">Menú</string>
+    <string name="portions_per_day">Porciones por día</string>
+    <string name="meal_times">Horarios de comida</string>
+    <string name="weekly_log">Registro semanal</string>
+    <string name="notifications">Notificaciones</string>
+    <string name="cat_name">Nombre del gato:</string>
+    <string name="current_portions">Porciones actuales:</string>
+    <string name="save_and_update">Guardar y actualizar</string>
+    <string name="monday">Lunes</string>
+    <string name="tuesday">Martes</string>
+    <string name="wednesday">Miércoles</string>
+    <string name="thursday">Jueves</string>
+    <string name="friday">Viernes</string>
+    <string name="saturday">Sábado</string>
+    <string name="sunday">Domingo</string>
+    <string name="portions">porciones</string>
+    <string name="set_time">Establecer hora</string>
+    <string name="notification_title">Hora de alimentar</string>
+    <string name="notification_message">Es hora de darle comida a tu: %1$s, son las %2$s</string>
+    <string name="channel_name">Recordatorios de comida</string>
+    <string name="channel_description">Notificaciones para recordar alimentar a tu gato</string>
+</resources>

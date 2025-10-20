@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:padding="24dp"
+    tools:context=".MenuActivity">
+
+    <!-- Icono superior -->
+    <ImageView
+        android:id="@+id/ivMenuIcon"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="32dp"
+        android:src="@mipmap/ic_launcher"
+        android:contentDescription="@string/app_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Título del menú -->
+    <TextView
+        android:id="@+id/tvMenuTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/menu"
+        android:textColor="@color/text_primary"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.01"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivMenuIcon" />
+
+    <!-- Contenedor de opciones -->
+    <LinearLayout
+        android:id="@+id/llMenuOptions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvMenuTitle">
+
+        <!-- Opción 1: Porciones por día -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardPortionsPerDay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/surface">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPortionsPerDay"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/portions_per_day"
+                android:textSize="16sp"
+                android:textColor="@color/text_primary"
+                android:gravity="start|center_vertical"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                app:icon="@android:drawable/ic_menu_my_calendar"
+                app:iconGravity="textStart"
+                app:iconPadding="16dp"
+                app:iconTint="@color/primary"
+                app:rippleColor="@color/ripple_light" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Opción 2: Horarios de comida -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardMealTimes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/surface">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMealTimes"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/meal_times"
+                android:textSize="16sp"
+                android:textColor="@color/text_primary"
+                android:gravity="start|center_vertical"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                app:icon="@android:drawable/ic_menu_recent_history"
+                app:iconGravity="textStart"
+                app:iconPadding="16dp"
+                app:iconTint="@color/primary"
+                app:rippleColor="@color/ripple_light" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Opción 3: Registro semanal -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardWeeklyLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/surface">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWeeklyLog"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/weekly_log"
+                android:textSize="16sp"
+                android:textColor="@color/text_primary"
+                android:gravity="start|center_vertical"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                app:icon="@android:drawable/ic_menu_view"
+                app:iconGravity="textStart"
+                app:iconPadding="16dp"
+                app:iconTint="@color/primary"
+                app:rippleColor="@color/ripple_light" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Opción 4: Notificaciones -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/surface">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNotifications"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/notifications"
+                android:textSize="16sp"
+                android:textColor="@color/text_primary"
+                android:gravity="start|center_vertical"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                app:icon="@android:drawable/ic_popup_reminder"
+                app:iconGravity="textStart"
+                app:iconPadding="16dp"
+                app:iconTint="@color/primary"
+                app:rippleColor="@color/ripple_light" />
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

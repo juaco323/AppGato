@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Oreja izquierda -->
+    <path
+        android:fillColor="#FFC0CB"
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:pathData="M50,60 L40,20 L70,50 Z"/>
+    
+    <!-- Oreja derecha -->
+    <path
+        android:fillColor="#FFC0CB"
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:pathData="M150,60 L160,20 L130,50 Z"/>
+    
+    <!-- Bigote izquierdo superior -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M20,110 L80,105"/>
+    
+    <!-- Bigote izquierdo medio -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M25,120 L80,115"/>
+    
+    <!-- Bigote izquierdo inferior -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M25,130 L80,125"/>
+    
+    <!-- Bigote derecho superior -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M180,110 L120,105"/>
+    
+    <!-- Bigote derecho medio -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M175,120 L120,115"/>
+    
+    <!-- Bigote derecho inferior -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M175,130 L120,125"/>
+    
+    <!-- Nariz -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M100,120 m-8,0 a8,10 0,1,1 16,0 a8,10 0,1,1 -16,0"/>
+    
+    <!-- Boca izquierda -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M100,125 Q85,135 75,130"/>
+    
+    <!-- Boca derecha -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M100,125 Q115,135 125,130"/>
+    
+</vector>
+
