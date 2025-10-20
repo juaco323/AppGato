@@ -36,6 +36,17 @@ class PortionsPerDayActivity : AppCompatActivity() {
             prefsManager.portionsPerDay = portions
             updateDisplay()
         }
+
+        binding.btnSavePortions.setOnClickListener {
+            // Guardar y mostrar confirmación
+            androidx.appcompat.app.AlertDialog.Builder(this)
+                .setTitle("Guardado")
+                .setMessage("Porciones por día actualizado: ${prefsManager.portionsPerDay}")
+                .setPositiveButton("OK") { _, _ ->
+                    finish()
+                }
+                .show()
+        }
     }
 
     private fun updateDisplay() {

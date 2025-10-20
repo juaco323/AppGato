@@ -34,6 +34,7 @@
         app:layout_constraintTop_toBottomOf="@id/ivCatIconPortions" />
 
     <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardPortions"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="48dp"
@@ -128,5 +129,28 @@
 
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
+
+    <!-- Botón Guardar y Actualizar -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSavePortions"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginTop="32dp"
+        android:text="@string/save_and_update"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:fontFamily="sans-serif-medium"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        app:cornerRadius="29dp"
+        app:backgroundTint="@color/primary"
+        app:rippleColor="@android:color/white"
+        app:elevation="8dp"
+        android:stateListAnimator="@null"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cardPortions"
+        app:layout_constraintWidth_percent="0.85" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

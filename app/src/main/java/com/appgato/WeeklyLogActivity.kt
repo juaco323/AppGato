@@ -60,7 +60,8 @@ class WeeklyLogAdapter : RecyclerView.Adapter<WeeklyLogAdapter.ViewHolder>() {
     private var logs = listOf<DailyLog>()
 
     fun submitList(list: List<DailyLog>) {
-        logs = list
+        // Ordenar cronológicamente por fecha (más reciente primero)
+        logs = list.sortedByDescending { it.date }
         notifyDataSetChanged()
     }
 

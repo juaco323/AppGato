@@ -140,7 +140,7 @@ class MealTimeAdapter(
     private var mealTimes = listOf<MealTime>()
 
     fun submitList(list: List<MealTime>) {
-        mealTimes = list
+        mealTimes = list.sortedWith(compareBy({ it.hour }, { it.minute }))
         notifyDataSetChanged()
     }
 
